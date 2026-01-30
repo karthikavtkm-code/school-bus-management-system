@@ -1,0 +1,33 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# Compiled
+*.class
+*.py[cod]
+*.jar
+
+# Package managers
+package-lock.json
+
+# IDEs
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Media
+*.mp4
+*.tiff
+*.avi
+*.flv
+*.mov
+*.wmv
